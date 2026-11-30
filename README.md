@@ -1,7 +1,16 @@
+> [!IMPORTANT]
+> **This repository is moving to the official Pterodactyl organization: [pterodactyl/yolks](https://github.com/pterodactyl/yolks).**
+>
+> - **Java images have already moved.** Use `ghcr.io/pterodactyl/yolks:java_*`. The `ghcr.io/ptero-eggs/yolks:java_*` images are no longer rebuilt and do **not** include the fix for CVE-2026-114938.
+> - **Other images are moving family by family.** Until a family has moved, its `ghcr.io/ptero-eggs/yolks` images stay available, but they may not be rebuilt regularly. Check [pterodactyl/yolks](https://github.com/pterodactyl/yolks) for the current tag.
+> - **Eggs have moved too:** [pterodactyl/game-eggs](https://github.com/pterodactyl/game-eggs), [pterodactyl/application-eggs](https://github.com/pterodactyl/application-eggs) and [pterodactyl/generic-eggs](https://github.com/pterodactyl/generic-eggs).
+> - **Already running servers keep their current image.** After you re-import an updated egg, change each server's Docker image in the panel (*Startup → Docker Image*), or use the server's admin page.
+>
+> Please open new issues and pull requests against the [pterodactyl](https://github.com/pterodactyl) repositories.
+
 # Yolks
 
-A curated collection of core images that can be used with Pterodactyl's Egg system. Each image is rebuilt
-periodically to ensure dependencies are always up-to-date.
+A curated collection of core images that can be used with Pterodactyl's Egg system.
 
 Images are hosted on `ghcr.io` and exist under the `games`, `installers`, and `yolks` spaces. The following logic
 is used when determining which space an image will live under:
